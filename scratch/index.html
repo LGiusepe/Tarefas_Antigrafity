@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Tarefas | Premium Todo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+            <p class="subtitle">Organize seu dia com estilo</p>
+        </header>
+
+        <div class="input-row">
+            <div class="input-group main-input">
+                <input type="text" id="todo-input" placeholder="O que você precisa fazer hoje?">
+            </div>
+            <div class="input-options">
+                <select id="category-input">
+                    <option value="personal">Pessoal</option>
+                    <option value="work">Trabalho</option>
+                    <option value="study">Estudo</option>
+                    <option value="shopping">Compras</option>
+                </select>
+                <input type="date" id="date-input">
+                <button id="add-btn">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Items rendered via JS -->
+            <li class="empty-state">
+                <i class="fa-regular fa-clipboard"></i>
+                <p>Nenhuma tarefa pendente</p>
+            </li>
+        </ul>
+
+        <div class="app-footer">
+            <span id="items-left">0 itens restantes</span>
+            <button id="clear-completed">Limpar Concluídas</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
